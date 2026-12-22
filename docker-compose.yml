@@ -1,0 +1,9 @@
+# The database is Supabase (external), so only the app runs here.
+services:
+  app:
+    build: .
+    image: company-cms:latest
+    env_file: .env
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
