@@ -1,4 +1,4 @@
-import { Pool, type QueryResultRow } from '@/node_modules/@types/pg';
+import { Pool, type QueryResultRow } from 'pg';
 
 declare global {
   // eslint-disable-next-line no-var
